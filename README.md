@@ -1,3 +1,8 @@
+> [!WARNING]
+> **Deprecated and unsupported**
+>
+> This project has been abandoned and is no longer maintained. It receives no updates, security fixes, or technical support. Please do not use it for new projects.
+
 # Dappur PHP Framework
 
 A stylish PHP application framework crafted using Slim, Twig, Eloquent and Sentinel designed to get you from clone to production in a matter of minutes.
